@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1698" viewBox="0 0 1200 1698"><title>东亚寻味地图｜低保真结构线框</title><defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#777"/></marker></defs><g font-family="Noto Sans CJK SC, sans-serif"><rect width="1200" height="1698" fill="#fff"/>
+<text x="35" y="38" font-size="17" fill="#777" font-weight="500" text-anchor="start">阶段 07 · 黑白灰结构稿 / 非成品</text>
+<text x="35" y="98" font-size="51" fill="#252525" font-weight="700" text-anchor="start">东亚寻味地图</text>
+<text x="35" y="137" font-size="26" fill="#444" font-weight="500" text-anchor="start">六城小吃怎样做出来？</text>
+<text x="1165" y="75" font-size="30" fill="#333" font-weight="700" text-anchor="end">6 城 / 18 种</text>
+<text x="1165" y="110" font-size="17" fill="#555" font-weight="400" text-anchor="end">8 类主工艺 · 6 组重点过程</text>
+<path d="M35 156H1165" fill="none" stroke="#777" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="180" font-size="17" fill="#555" font-weight="500" text-anchor="start">① 概览：六城定位与归属   →   ② 深读：各城代表工艺   →   ③ 比较：样本内加工方式</text>
+<rect x="415" y="508" width="370" height="505" rx="7" fill="#fafafa" stroke="#999"/>
+<text x="431" y="536" font-size="22" fill="#333" font-weight="700" text-anchor="start">①  地理定位区</text>
+<text x="431" y="563" font-size="15" fill="#555" font-weight="400" text-anchor="start">东亚城市点 · 按经纬度计算</text>
+<text x="431" y="590" font-size="15" fill="#555" font-weight="400" text-anchor="start">底图待确认：本区不绘虚构国界/海岸</text>
+<rect x="425" y="631" width="350" height="174.07341358265208" rx="0" fill="#f3f3f3" stroke="#bbb"/>
+<path d="M425 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">115°E</text>
+<path d="M489.81481481481484 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="489.81481481481484" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">120°E</text>
+<path d="M554.6296296296297 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="554.6296296296297" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">125°E</text>
+<path d="M619.4444444444445 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="619.4444444444445" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">130°E</text>
+<path d="M684.2592592592594 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="684.2592592592594" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">135°E</text>
+<path d="M749.0740740740741 631V805.073413582652" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="749.0740740740741" y="625" font-size="11" fill="#777" font-weight="400" text-anchor="middle">140°E</text>
+<path d="M425 805.073413582652H775" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="428" y="800.073413582652" font-size="11" fill="#777" font-weight="400" text-anchor="start">30°N</text>
+<path d="M425 725.9491346814466H775" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="428" y="720.9491346814466" font-size="11" fill="#777" font-weight="400" text-anchor="start">35°N</text>
+<path d="M425 646.8248557802411H775" fill="none" stroke="#d7d7d7" stroke-width="1" stroke-dasharray="3 4"  stroke-linejoin="round" stroke-linecap="round"/>
+<text x="428" y="641.8248557802411" font-size="11" fill="#777" font-weight="400" text-anchor="start">40°N</text>
+<path d="M580.27 685.34V640H765V480" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M453.22 660.40H408V550H405" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M508.71 785.74H408V910H405" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745.08 715.03H791V550H795" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690.75 730.79V808H791V940H795" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M606.87 724.33V819H778V1027H600V1033" fill="none" stroke="#8f8f8f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="580.2703703703703" cy="685.3425547493479" r="5.5" fill="#444" stroke="#fff"/><text x="570.2703703703703" y="674.3425547493479" font-size="14" fill="#333" font-weight="700" text-anchor="end">首尔</text>
+<circle cx="453.22037037037046" cy="660.4025820396879" r="5.5" fill="#444" stroke="#fff"/><text x="466.22037037037046" y="650.4025820396879" font-size="14" fill="#333" font-weight="700" text-anchor="start">天津</text>
+<circle cx="508.71481481481476" cy="785.7354398191974" r="5.5" fill="#444" stroke="#fff"/><text x="498.71481481481476" y="773.7354398191974" font-size="14" fill="#333" font-weight="700" text-anchor="end">上海</text>
+<circle cx="745.0814814814817" cy="715.0299841930803" r="5.5" fill="#444" stroke="#fff"/><text x="736.0814814814817" y="703.0299841930803" font-size="14" fill="#333" font-weight="700" text-anchor="end">东京</text>
+<circle cx="690.7537037037038" cy="730.7915405502004" r="5.5" fill="#444" stroke="#fff"/><text x="705.7537037037038" y="722.7915405502004" font-size="14" fill="#333" font-weight="700" text-anchor="start">大阪</text>
+<circle cx="606.8703703703704" cy="724.3349993918621" r="5.5" fill="#444" stroke="#fff"/><text x="594.8703703703704" y="742.3349993918621" font-size="14" fill="#333" font-weight="700" text-anchor="end">釜山</text>
+<text x="431" y="837" font-size="14" fill="#555" font-weight="400" text-anchor="start">● 城市定位   ─ 归属（非路线）</text>
+<text x="431" y="865" font-size="20" fill="#333" font-weight="700" text-anchor="start">②  食物模块</text>
+<text x="431" y="893" font-size="15" fill="#444" font-weight="400" text-anchor="start">每城三种，其中一道展示制作过程。</text>
+<text x="431" y="917" font-size="14" fill="#666" font-weight="400" text-anchor="start">浅灰框仅占图位，不代表面积或数量。</text>
+<text x="431" y="957" font-size="14" fill="#333" font-weight="500" text-anchor="start">对照：天津煎饼馃子与首尔绿豆煎饼</text>
+<text x="431" y="980" font-size="14" fill="#555" font-weight="400" text-anchor="start">都使用绿豆基底，薄摊包卷与煎制不同。</text>
+<rect x="415" y="190" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="430" y="218" font-size="24" fill="#222" font-weight="700" text-anchor="start">首尔</text>
+<text x="770" y="217" font-size="15" fill="#666" font-weight="400" text-anchor="end">韩国 · 3 项</text>
+<path d="M430 229H770" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="240" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M430 240l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="507" y="261" font-size="19" fill="#333" font-weight="700" text-anchor="start">紫菜包饭</text>
+<text x="507" y="282" font-size="15" fill="#555" font-weight="400" text-anchor="start">米饭 / 卷制</text>
+<text x="507" y="301" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G08</text>
+<rect x="430" y="316" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="468" y="340" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M507 334h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="468" y="369" font-size="13" fill="#333" font-weight="400" text-anchor="middle">紫菜铺</text>
+<text x="468" y="384" font-size="13" fill="#333" font-weight="400" text-anchor="middle">熟米饭</text>
+<rect x="518" y="316" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="556" y="340" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<path d="M595 334h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="556" y="369" font-size="13" fill="#333" font-weight="400" text-anchor="middle">摆放配料</text>
+<rect x="606" y="316" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="644" y="340" font-size="16" fill="#555" font-weight="600" text-anchor="middle">3</text>
+<path d="M683 334h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="644" y="369" font-size="13" fill="#333" font-weight="400" text-anchor="middle">卷起来</text>
+<rect x="694" y="316" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="732" y="340" font-size="16" fill="#555" font-weight="600" text-anchor="middle">4</text>
+<text x="732" y="369" font-size="13" fill="#333" font-weight="400" text-anchor="middle">切段</text>
+<path d="M430 404H770" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="412" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="460" y="428" font-size="15" fill="#333" font-weight="600" text-anchor="start">绿豆煎饼</text>
+<text x="775" y="428" font-size="12" fill="#555" font-weight="400" text-anchor="end">绿豆 / G01</text>
+<rect x="430" y="441" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="460" y="457" font-size="15" fill="#333" font-weight="600" text-anchor="start">辣炒年糕</text>
+<text x="775" y="457" font-size="12" fill="#555" font-weight="400" text-anchor="end">年糕 / G05</text>
+<rect x="35" y="420" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="50" y="448" font-size="24" fill="#222" font-weight="700" text-anchor="start">天津</text>
+<text x="390" y="447" font-size="15" fill="#666" font-weight="400" text-anchor="end">中国 · 3 项</text>
+<path d="M50 459H390" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="470" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M50 470l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="127" y="491" font-size="19" fill="#333" font-weight="700" text-anchor="start">煎饼馃子</text>
+<text x="127" y="512" font-size="15" fill="#555" font-weight="400" text-anchor="start">绿豆面 / 摊制薄饼</text>
+<text x="127" y="531" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G01</text>
+<rect x="50" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="102.66666666666666" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M156.33333333333331 564h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.66666666666666" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">摊制薄饼</text>
+<rect x="167.33333333333331" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="219.99999999999997" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<path d="M273.66666666666663 564h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="219.99999999999997" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">加入鸡蛋等配料</text>
+<rect x="284.66666666666663" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="337.3333333333333" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">3</text>
+<text x="337.3333333333333" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">包入油条或薄脆</text>
+<path d="M50 634H390" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="642" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="80" y="658" font-size="15" fill="#333" font-weight="600" text-anchor="start">耳朵眼炸糕</text>
+<text x="395" y="658" font-size="12" fill="#555" font-weight="400" text-anchor="end">糯米皮 / G04</text>
+<rect x="50" y="671" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="80" y="687" font-size="15" fill="#333" font-weight="600" text-anchor="start">锅巴菜</text>
+<text x="395" y="687" font-size="12" fill="#555" font-weight="400" text-anchor="end">绿豆小米浆 / G05</text>
+<rect x="35" y="815" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="50" y="843" font-size="24" fill="#222" font-weight="700" text-anchor="start">上海</text>
+<text x="390" y="842" font-size="15" fill="#666" font-weight="400" text-anchor="end">中国 · 3 项</text>
+<path d="M50 854H390" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="865" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M50 865l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="127" y="886" font-size="19" fill="#333" font-weight="700" text-anchor="start">南翔小笼馒头</text>
+<text x="127" y="907" font-size="15" fill="#555" font-weight="400" text-anchor="start">小麦面粉 / 入笼蒸制</text>
+<text x="127" y="926" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G06</text>
+<rect x="50" y="941" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="88" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M127 959h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">揉面</text>
+<rect x="138" y="941" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="176" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<path d="M215 959h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">擀皮</text>
+<rect x="226" y="941" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="264" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">3</text>
+<path d="M303 959h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="264" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">包馅</text>
+<rect x="314" y="941" width="76" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="352" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">4</text>
+<text x="352" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">入笼蒸熟</text>
+<path d="M50 1029H390" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="1037" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="80" y="1053" font-size="15" fill="#333" font-weight="600" text-anchor="start">生煎馒头</text>
+<text x="395" y="1053" font-size="12" fill="#555" font-weight="400" text-anchor="end">小麦面粉 / G02</text>
+<rect x="50" y="1066" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="80" y="1082" font-size="15" fill="#333" font-weight="600" text-anchor="start">粢饭糕</text>
+<text x="395" y="1082" font-size="12" fill="#555" font-weight="400" text-anchor="end">大米糯米饭 / G04</text>
+<rect x="795" y="420" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="810" y="448" font-size="24" fill="#222" font-weight="700" text-anchor="start">东京</text>
+<text x="1150" y="447" font-size="15" fill="#666" font-weight="400" text-anchor="end">日本 · 3 项</text>
+<path d="M810 459H1150" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810" y="470" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M810 470l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="887" y="491" font-size="19" fill="#333" font-weight="700" text-anchor="start">人形烧</text>
+<text x="887" y="512" font-size="15" fill="#555" font-weight="400" text-anchor="start">小麦面粉 / 铸模烤制</text>
+<text x="887" y="531" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G03</text>
+<rect x="810" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="862.6666666666666" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M916.3333333333334 564h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="862.6666666666666" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">混合糕糊</text>
+<rect x="927.3333333333334" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="980" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<path d="M1033.6666666666667 564h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="980" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">放入模具</text>
+<rect x="1044.6666666666667" y="546" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="1097.3333333333335" y="570" font-size="16" fill="#555" font-weight="600" text-anchor="middle">3</text>
+<text x="1097.3333333333335" y="599" font-size="13" fill="#333" font-weight="400" text-anchor="middle">模内烤熟</text>
+<path d="M810 634H1150" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810" y="642" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="840" y="658" font-size="15" fill="#333" font-weight="600" text-anchor="start">文字烧</text>
+<text x="1155" y="658" font-size="12" fill="#555" font-weight="400" text-anchor="end">小麦面粉 / G01</text>
+<rect x="810" y="671" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="840" y="687" font-size="15" fill="#333" font-weight="600" text-anchor="start">雷米花糖</text>
+<text x="1155" y="687" font-size="12" fill="#555" font-weight="400" text-anchor="end">米粒 / G07</text>
+<rect x="795" y="815" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="810" y="843" font-size="24" fill="#222" font-weight="700" text-anchor="start">大阪</text>
+<text x="1150" y="842" font-size="15" fill="#666" font-weight="400" text-anchor="end">日本 · 3 项</text>
+<path d="M810 854H1150" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810" y="865" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M810 865l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="887" y="886" font-size="19" fill="#333" font-weight="700" text-anchor="start">串炸</text>
+<text x="887" y="907" font-size="15" fill="#555" font-weight="400" text-anchor="start">可变食材 / 裹糊油炸</text>
+<text x="887" y="926" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G04</text>
+<rect x="810" y="941" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="862.6666666666666" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M916.3333333333334 959h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="862.6666666666666" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">穿串</text>
+<rect x="927.3333333333334" y="941" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="980" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<path d="M1033.6666666666667 959h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="980" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">裹面糊</text>
+<rect x="1044.6666666666667" y="941" width="105.33333333333333" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="1097.3333333333335" y="965" font-size="16" fill="#555" font-weight="600" text-anchor="middle">3</text>
+<text x="1097.3333333333335" y="994" font-size="13" fill="#333" font-weight="400" text-anchor="middle">油炸</text>
+<path d="M810 1029H1150" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810" y="1037" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="840" y="1053" font-size="15" fill="#333" font-weight="600" text-anchor="start">章鱼烧</text>
+<text x="1155" y="1053" font-size="12" fill="#555" font-weight="400" text-anchor="end">面糊 / G03</text>
+<rect x="810" y="1066" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="840" y="1082" font-size="15" fill="#333" font-weight="600" text-anchor="start">大阪烧</text>
+<text x="1155" y="1082" font-size="12" fill="#555" font-weight="400" text-anchor="end">小麦面糊 / G01</text>
+<rect x="415" y="1033" width="370" height="288" rx="7" fill="#fff" stroke="#888"/>
+<text x="430" y="1061" font-size="24" fill="#222" font-weight="700" text-anchor="start">釜山</text>
+<text x="770" y="1060" font-size="15" fill="#666" font-weight="400" text-anchor="end">韩国 · 3 项</text>
+<path d="M430 1072H770" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="1083" width="66" height="63" rx="4" fill="#ededed" stroke="#aaa"/>
+<path d="M430 1083l66 63m0 -63l-66 63" fill="none" stroke="#ccc" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="507" y="1104" font-size="19" fill="#333" font-weight="700" text-anchor="start">汤煮年糕串</text>
+<text x="507" y="1125" font-size="15" fill="#555" font-weight="400" text-anchor="start">长条年糕 / 鱼饼汤浸热</text>
+<text x="507" y="1144" font-size="13" fill="#666" font-weight="400" text-anchor="start">重点解读 · G05</text>
+<rect x="430" y="1159" width="164" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="512" y="1183" font-size="16" fill="#555" font-weight="600" text-anchor="middle">1</text>
+<path d="M595 1177h9" fill="none" stroke="#777" stroke-width="1"  marker-end="url(#arrow)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="512" y="1212" font-size="13" fill="#333" font-weight="400" text-anchor="middle">长条年糕穿串</text>
+<rect x="606" y="1159" width="164" height="35" rx="3" fill="#efefef" stroke="#bbb"/>
+<text x="688" y="1183" font-size="16" fill="#555" font-weight="600" text-anchor="middle">2</text>
+<text x="688" y="1212" font-size="13" fill="#333" font-weight="400" text-anchor="middle">放入鱼饼汤中浸热</text>
+<path d="M430 1247H770" fill="none" stroke="#bbb" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="1255" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="460" y="1271" font-size="15" fill="#333" font-weight="600" text-anchor="start">坚果糖饼</text>
+<text x="775" y="1271" font-size="12" fill="#555" font-weight="400" text-anchor="end">饼皮 / G04</text>
+<rect x="430" y="1284" width="23" height="22" rx="2" fill="#eee" stroke="#bbb"/>
+<text x="460" y="1300" font-size="15" fill="#333" font-weight="600" text-anchor="start">鱼饼</text>
+<text x="775" y="1300" font-size="12" fill="#555" font-weight="400" text-anchor="end">鱼糜 / G04</text>
+<text x="35" y="1350" font-size="25" fill="#333" font-weight="700" text-anchor="start">③  18 项小吃的主工艺类型</text>
+<text x="1165" y="1350" font-size="16" fill="#555" font-weight="400" text-anchor="end">仅本图样本统计 · 非地区普查或销量</text>
+<path d="M35 1363H1165" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1399" font-size="16" fill="#333" font-weight="400" text-anchor="start">G01  平锅/铁板摊煎</text>
+<rect x="245" y="1384" width="120" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="373" y="1399" font-size="15" fill="#444" font-weight="500" text-anchor="start">4 项</text>
+<path d="M245 1381v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1438" font-size="16" fill="#333" font-weight="400" text-anchor="start">G02  煎焖复合</text>
+<rect x="245" y="1423" width="30" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="283" y="1438" font-size="15" fill="#444" font-weight="500" text-anchor="start">1 项</text>
+<path d="M245 1420v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1477" font-size="16" fill="#333" font-weight="400" text-anchor="start">G03  模具加热成形</text>
+<rect x="245" y="1462" width="60" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="313" y="1477" font-size="15" fill="#444" font-weight="500" text-anchor="start">2 项</text>
+<path d="M245 1459v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1516" font-size="16" fill="#333" font-weight="400" text-anchor="start">G04  油中煎炸</text>
+<rect x="245" y="1501" width="150" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="403" y="1516" font-size="15" fill="#444" font-weight="500" text-anchor="start">5 项</text>
+<path d="M245 1498v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="1399" font-size="16" fill="#333" font-weight="400" text-anchor="start">G05  汤卤加工</text>
+<rect x="835" y="1384" width="90" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="933" y="1399" font-size="15" fill="#444" font-weight="500" text-anchor="start">3 项</text>
+<path d="M835 1381v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="1438" font-size="16" fill="#333" font-weight="400" text-anchor="start">G06  蒸制</text>
+<rect x="835" y="1423" width="30" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="873" y="1438" font-size="15" fill="#444" font-weight="500" text-anchor="start">1 项</text>
+<path d="M835 1420v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="1477" font-size="16" fill="#333" font-weight="400" text-anchor="start">G07  糖浆黏合成形</text>
+<rect x="835" y="1462" width="30" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="873" y="1477" font-size="15" fill="#444" font-weight="500" text-anchor="start">1 项</text>
+<path d="M835 1459v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="1516" font-size="16" fill="#333" font-weight="400" text-anchor="start">G08  卷制成形</text>
+<rect x="835" y="1501" width="30" height="17" rx="1" fill="#828282" stroke="none"/>
+<text x="873" y="1516" font-size="15" fill="#444" font-weight="500" text-anchor="start">1 项</text>
+<path d="M835 1498v23" fill="none" stroke="#444" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M35 1558H1165" fill="none" stroke="#aaa" stroke-width="1"   stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1584" font-size="15" fill="#444" font-weight="400" text-anchor="start">口径：六城市各选 3 项；6 项重点为编辑选样。定位点是关联地点，不代表唯一产地。</text>
+<text x="35" y="1611" font-size="15" fill="#444" font-weight="400" text-anchor="start">灰框均为待绘制的食物/动作插画位置。G01–G08 暂用编码，正式稿以图符＋文字图例替换。</text>
+<text x="35" y="1638" font-size="14" fill="#666" font-weight="400" text-anchor="start">定位资料：GeoNames（CC BY）｜食物资料：见项目资料记录｜底图来源与比例尺待核定。</text>
+<text x="35" y="1667" font-size="14" fill="#777" font-weight="400" text-anchor="start">作者：路雅如（署名暂拟）   |   A1 竖幅比例试排 · 尚未确认</text>
+</g></svg>
