@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="955" viewBox="0 0 1200 955">
+<title>东亚寻味地图 · 天津模块试排</title>
+<defs><marker id="ar" markerWidth="6" markerHeight="6" orient="auto" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#81786B"/></marker></defs>
+<rect width="1200" height="955" fill="#F8F3E7"/>
+<g font-family="Noto Sans CJK SC" fill="#302A25">
+<text x="46" y="42" font-size="15" fill="#5F584D">东亚寻味地图 / 城市模块试排</text>
+<text x="42" y="105" font-family="Noto Serif CJK SC" font-weight="700" font-size="61">天津</text>
+<text x="190" y="98" font-size="22" fill="#5F584D">中国 · 3 种小吃</text>
+<path d="M46 120H1154" stroke="#b9af9a" stroke-width="1" fill="none"/>
+<defs><clipPath id="crop1" clipPathUnits="userSpaceOnUse"><rect x="40" y="125" width="355" height="355"/></clipPath></defs><g clip-path="url(#crop1)"><image x="40" y="125" width="1065" height="710" xlink:href="天津六项插画试片.png"/></g>
+<text x="217.5" y="482" font-size="26" font-weight="700" text-anchor="middle" fill="#9F412F">煎饼馃子</text>
+<text x="217.5" y="512" font-size="18" fill="#5F584D" text-anchor="middle">绿豆面 · 平锅/铁板摊煎</text>
+<defs><clipPath id="crop2" clipPathUnits="userSpaceOnUse"><rect x="430" y="125" width="330" height="330"/></clipPath></defs><g clip-path="url(#crop2)"><image x="100" y="125" width="990" height="660" xlink:href="天津六项插画试片.png"/></g>
+<text x="595" y="482" font-size="26" font-weight="700" text-anchor="middle" fill="#302A25">耳朵眼炸糕</text>
+<text x="595" y="512" font-size="18" fill="#5F584D" text-anchor="middle">糯米皮 · 油中煎炸</text>
+<defs><clipPath id="crop3" clipPathUnits="userSpaceOnUse"><rect x="818" y="125" width="330" height="330"/></clipPath></defs><g clip-path="url(#crop3)"><image x="158" y="125" width="990" height="660" xlink:href="天津六项插画试片.png"/></g>
+<text x="983" y="482" font-size="26" font-weight="700" text-anchor="middle" fill="#302A25">锅巴菜</text>
+<text x="983" y="512" font-size="18" fill="#5F584D" text-anchor="middle">绿豆小米浆 · 汤卤加工</text>
+<path d="M46 544H1154" stroke="#b9af9a" stroke-width="1"/>
+<text x="46" y="586" font-family="Noto Serif CJK SC" font-weight="700" font-size="30" fill="#9F412F">煎饼馃子 · 重点工艺</text>
+<text x="1154" y="582" text-anchor="end" font-size="16" fill="#5F584D">三步主要动作示意</text>
+<defs><clipPath id="crop4" clipPathUnits="userSpaceOnUse"><rect x="75.5" y="592" width="263" height="270"/></clipPath></defs><g clip-path="url(#crop4)"><image x="75.5" y="322" width="810" height="540" xlink:href="天津六项插画试片.png"/></g>
+<circle cx="108" cy="870" r="14" stroke="#81786B" fill="none" stroke-width="1.2"/><text x="108" y="875.7" text-anchor="middle" font-size="15" font-weight="500">1</text><text x="131" y="876" font-size="18" font-weight="500">摊制薄饼</text>
+<defs><clipPath id="crop5" clipPathUnits="userSpaceOnUse"><rect x="462.5" y="592" width="263" height="270"/></clipPath></defs><g clip-path="url(#crop5)"><image x="192.5" y="322" width="810" height="540" xlink:href="天津六项插画试片.png"/></g>
+<circle cx="495" cy="870" r="14" stroke="#81786B" fill="none" stroke-width="1.2"/><text x="495" y="875.7" text-anchor="middle" font-size="15" font-weight="500">2</text><text x="518" y="876" font-size="18" font-weight="500">加入鸡蛋等配料</text>
+<defs><clipPath id="crop6" clipPathUnits="userSpaceOnUse"><rect x="849.5" y="592" width="270" height="270"/></clipPath></defs><g clip-path="url(#crop6)"><image x="309.5" y="322" width="810" height="540" xlink:href="天津六项插画试片.png"/></g>
+<circle cx="882" cy="870" r="14" stroke="#81786B" fill="none" stroke-width="1.2"/><text x="882" y="875.7" text-anchor="middle" font-size="15" font-weight="500">3</text><text x="905" y="876" font-size="18" font-weight="500">包入油条或薄脆</text>
+<path d="M374 727H416" fill="none" stroke="#81786B" stroke-width="1.7" marker-end="url(#ar)"/><path d="M761 727H803" fill="none" stroke="#81786B" stroke-width="1.7" marker-end="url(#ar)"/>
+<path d="M46 907H1154" stroke="#b9af9a" stroke-width="1"/>
+<text x="46" y="936" font-size="14" fill="#5F584D">工艺示意为选定版本的三项主要操作，不是完整食谱。图中以油条示范可选内包食材；其余为原创插画试片。</text>
+</g>
+</svg>
