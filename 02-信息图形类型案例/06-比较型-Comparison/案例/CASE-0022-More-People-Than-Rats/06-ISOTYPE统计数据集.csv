@@ -1,0 +1,8 @@
+record_id,category,period,metric,raw_value,unit,glyph_id,symbol_unit,observed_symbols,evidence_status
+P1,Humans,2022图面估计,全球个体估计,8000,百万个体,DOT_HUMAN,1,,原图直接标值换算为百万单位；未逐点计数
+P2,Rats,2022图面估计,全球个体估计,7000,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数
+P3,Dogs,2022图面估计,全球个体估计,900,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数
+P4,Sheep,2022图面估计,全球个体估计,1000,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数
+P5,Cats,2022图面估计,全球个体估计,440,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数
+P6,Cows,2022图面估计,全球个体估计,1500,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数
+P7,Pigs,2022图面估计,全球个体估计,780,百万个体,DOT_ANIMAL,1,,原图直接标值换算为百万单位；未逐点计数

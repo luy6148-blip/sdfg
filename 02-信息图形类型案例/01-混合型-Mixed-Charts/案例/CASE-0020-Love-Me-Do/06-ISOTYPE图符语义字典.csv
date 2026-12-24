@@ -1,0 +1,7 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+NOTE_SINGLE,英国榜单单曲,Single,事件图符,实心音符头及符杆,真实演奏、音高和声音,音符点＋年份位置＋榜单位置,实心区分发行
+NOTE_RERELEASE,再发行,Re-release,事件图符,空心音符头及符杆,具体歌曲音频与时值,空心音符＋年份位置,空心区分再发行
+NOTE_GROUP,关联或近位置多首单曲,Grouped notes,复合事件图符,并置或带旗的音符,节奏与演奏含义,多个音符组合＋关系位置,与图例对应
+DISC_STUDIO,录音室专辑,Studio album,类别图符,唱片中心孔与黑色圆片,封面、厂牌及实物尺寸,唱片剪影＋年份,深色区分
+DISC_OTHER,合辑或现场专辑,Compilation or live,类别图符,浅色轮廓唱片,封面和材质,空心唱片轮廓＋年份,浅色区分
+RECORD_RING,一张美国录音室专辑,US studio album ring,复合定量图符,抽象黑色环带及白色分界,唱片封面/歌曲列表,环重复＝专辑；环宽＝销量,黑环

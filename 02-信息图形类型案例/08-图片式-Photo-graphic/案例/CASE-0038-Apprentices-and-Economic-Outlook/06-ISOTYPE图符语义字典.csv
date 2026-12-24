@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+TARGET_YES,目标人群中的学徒,Apprenticeship target share,定量比例图符,统一正面站姿、圆头与四肢,面部、衣服、个性,人形＋红色填充,目标分子
+TARGET_OTHER,目标分母中的其余人,Remaining target denominator,定量比例图符,相同人形轮廓与尺寸,写实身份和质感,人形＋浅色填充＋重复,目标分母余量
+UNEMPLOY_ICON,失业指标提示,Unemployment indicator,类别提示符,三枚红色正立人形,职业细节与个体身份,基础人形＋重复＋数值标签,主题提示；无单枚单位

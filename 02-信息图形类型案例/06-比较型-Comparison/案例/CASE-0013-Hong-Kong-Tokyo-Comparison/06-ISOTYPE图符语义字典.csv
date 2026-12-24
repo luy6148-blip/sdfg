@@ -1,0 +1,5 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+POP_HK,香港北区人口,North District population,视觉借鉴图符,圆头、直立躯干与双腿的橙色人形,五官、服饰、年龄,基础人形＋橘黄＋重复,香港组
+POP_TOKYO,东京江东区人口,Koto City population,视觉借鉴图符,直立短身圆头的赭色人形,身份和写实细节,基础人形＋赭色＋重复,东京组
+DENSITY_HK,香港北区人口密度,North District density,视觉借鉴图符,不同高度小建筑及窗格,立面真实尺度与透视,城市建筑剪影＋橘黄,香港组
+DENSITY_TOKYO,东京江东区人口密度,Koto City density,视觉借鉴图符,相邻小楼窗格反复排列,具体地标、楼高与体积,城市建筑剪影＋赭色＋重复,东京组

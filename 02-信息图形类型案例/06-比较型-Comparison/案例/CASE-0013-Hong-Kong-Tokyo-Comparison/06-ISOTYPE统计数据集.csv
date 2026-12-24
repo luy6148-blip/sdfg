@@ -1,0 +1,5 @@
+record_id,category,period,metric,raw_value,unit,glyph_id,symbol_unit,observed_symbols,evidence_status
+H1,香港北区,未标注,人口,304134,人,POP_HK,,3,原图数值；人物外形可见3枚；未定义单枚单位
+T1,东京江东区,未标注,人口,488632,人,POP_TOKYO,,5,原图数值；人物外形可见5枚；未定义单枚单位
+H2,香港北区,未标注,人口密度,2215,人/km²,DENSITY_HK,,,原图数值；楼群单枚单位不明确
+T2,东京江东区,未标注,人口密度,12170,人/km²,DENSITY_TOKYO,,,原图数值；楼群单枚单位不明确

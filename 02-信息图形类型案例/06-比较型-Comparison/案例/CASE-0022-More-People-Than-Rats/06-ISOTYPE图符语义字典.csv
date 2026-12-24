@@ -1,0 +1,10 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+DOT_HUMAN,人类数量单位,Human unit dot,定量图符,等尺寸小圆点,任何人体外形与个体身份,圆点＋红色＋重复,人类组
+DOT_ANIMAL,其他哺乳动物数量单位,Animal unit dot,定量图符,等尺寸小圆点,物种形体及每个体特征,圆点＋绿色＋重复＋群组,非人类组
+ICON_HUMAN,人类标签,Human label,类别图符,直立人形轮廓,五官、衣着与身份,人形剪影＋标签,红色关联人类
+ICON_RAT,鼠类标签,Rat label,类别图符,侧面小身体和细尾,毛色、体重和品种,动物剪影＋类名＋数值,灰黑色类别
+ICON_COW,牛标签,Cow label,类别图符,侧面四足与头、尾,毛色及畜种细节,动物剪影＋类名＋数值,灰黑色类别
+ICON_DOG,犬标签,Dog label,类别图符,侧面四足及尾巴,品种、体重、毛色,动物剪影＋标签,灰黑色类别
+ICON_SHEEP,羊标签,Sheep label,类别图符,侧面圆厚躯干和短腿,毛发纹理,动物剪影＋标签,灰黑色类别
+ICON_CAT,猫标签,Cat label,类别图符,小型四足、尖耳和长尾,毛色与品种,动物剪影＋标签,灰黑色类别
+ICON_PIG,猪标签,Pig label,类别图符,圆躯干及短腿,品种和皮肤细节,动物剪影＋标签,灰黑色类别

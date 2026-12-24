@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+STAR_BLACK,截至该影片的获奖,Award to reference film,定量图符,五角黑色星,奖杯实体、材质和透视,星形＋黑色填充＋重复,已截至该节点的奖数
+STAR_GREY,职业总量中的其余获奖,Other career awards,定量图符,同尺寸灰色星,奖杯与年份细节,同一星形＋灰色填充＋重复,职业累计余量
+PORTRAIT,获奖者身份,Recipient portrait,身份标识,圆形裁剪的人脸照片,周边场景,圆形肖像＋底色＋文字,底色是影片题材而非获奖数

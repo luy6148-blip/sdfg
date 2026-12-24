@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+MASTER,大师傅,Master craftsman,定量图符,正面直立人形、圆头、躯干及四肢,五官、衣物、工具及真实身份,通用人形＋深蓝灰＋独立括线,大师傅身份
+APPRENTICE,学徒,Apprentice,定量图符,与大师傅相同尺寸的人形,写实身体、年龄与动作,通用人形＋浅蓝灰＋重复10次＋括线,学徒身份
+STEP,工序编号,Process step,顺序标识,圆圈与阿拉伯数字,动作图形的真实细节,圆形＋数字＋引文,工序顺序不是人数

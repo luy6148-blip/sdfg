@@ -1,0 +1,7 @@
+record_id,category,period,metric,raw_value,unit,glyph_id,symbol_unit,observed_symbols,evidence_status
+LP1,The Beatles,图面截至2012报道,美国录音室专辑数,17,张,RECORD_RING,1,,图面直标专辑数；未逐环计数
+LP2,Queen,图面截至2012报道,美国录音室专辑数,15,张,RECORD_RING,1,,图面直标专辑数
+LP3,Led Zeppelin,图面截至2012报道,美国录音室专辑数,9,张,RECORD_RING,1,,图面直标专辑数
+LP4,The Rolling Stones,图面截至2012报道,美国录音室专辑数,24,张,RECORD_RING,1,,图面直标专辑数
+LP5,Michael Jackson,图面截至2012报道,美国录音室专辑数,10,张,RECORD_RING,1,,图面直标专辑数
+LP6,Elvis Presley,图面截至2012报道,美国录音室专辑数,22,张,RECORD_RING,1,,图面直标专辑数

@@ -70,9 +70,9 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 
 ## 七、入库与案例归档
 
-- [本项目的案例研究](./03-案例研究/README.md)：存原作研究记录、当代方法应用、视觉借鉴案例及各自的可核验数据与材料。
+- [本项目的案例研究](./03-案例库/00-案例研究索引.md)：存原作研究记录、当代方法应用、视觉借鉴案例及各自的可核验数据与材料。
 - [02 表现形式目录](../02-信息图形类型案例/README.md)｜[02 案例索引](../02-信息图形类型案例/案例索引.md)。
-- 历史原作未获公开再发布许可时，仅保留官方来源、馆藏资料和权利状态；不把外链当成本地已上传原图。每件可入库案例按现行 V3 标准存 `分析.md`、`基础数据集.csv`、`数据字典.md` 及原图或 `原图来源.md`。
+- 历史原作未获公开再发布许可时，仅保留官方来源、馆藏资料和权利状态；不把外链当成本地已上传原图。独立专项案例按 [专项平铺拆解模板](./03-案例库/案例拆解模板.md) 归档；与 02 已有 CASE 同源时，原图保留在 02，在原夹追加 `06-ISOTYPE分析.md` 及专项语义/统计 CSV，索引跨库引用，不重复存图。
 - 将案例的**信息逻辑**回写对应 01 类型，将图符编码及转译规律回写本 ISOTYPE 方法说明；不得让 ISOTYPE 取代主类型判断。
 
 ## 八、可核验参考资料
@@ -82,4 +82,13 @@ ISOTYPE 的关键不只是“画风相同的扁平图标”，而是**借助标�
 3. Stanford Encyclopedia of Philosophy，*Otto Neurath: Visual Education*：https://plato.stanford.edu/entries/neurath/visual-education.html
 4. Christopher Burke，*Talking pictures (Isotype)*，Eye Magazine（2008）：https://www.eyemagazine.com/feature/article/talking-pictures1
 
-**本项目当前状态：** 已建立独立研究目录与方法体系，尚未收入经核实的独立案例原图。
+**本项目当前状态（2026-12-24）：** 7 件原有 02 案例的 ISOTYPE 专项分析已经关联归档（6 件局部当代方法级、1 件视觉借鉴；独立历史原作暂为 0）。[案例索引](./03-案例库/00-案例研究索引.md)。
+
+## 九、从本仓库原图提炼的边界判例
+
+1. **标准等单位可由具象或抽象图符承载。** [ISO-CASE-0001 Which Birds Prefer Which Seeds?｜鸟类种子偏好](../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0008-Birds-Seed-Preferences/06-ISOTYPE分析.md) 用种子图符按鸟类类别重复；[ISO-CASE-0005 More People Than Rats｜人类与其他哺乳动物数量比较](../02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0022-More-People-Than-Rats/06-ISOTYPE分析.md) 的圆点明确每枚100万个体，旁边的物种剪影只识别类别。两者都要保证单位明确，并将类别标签与计量符号分开；第二例属于抽象等值符号的现代对应，不等于经典象形剪影。
+2. **比例图符与绝对数量的分母不同。** [ISO-CASE-0006 Cracking the Enigma｜兵马俑制作工艺](../02-信息图形类型案例/05-流程图型-Process/案例/CASE-0026-Terracotta-Warrior-Making/06-ISOTYPE分析.md) 把单个师徒组转译为1+10名人员；[ISO-CASE-0007 The Apprentices / Economic Outlook｜学徒与经济展望](../02-信息图形类型案例/08-图片式-Photo-graphic/案例/CASE-0038-Apprentices-and-Economic-Outlook/06-ISOTYPE分析.md) 用5个等份表示2020目标的1/5，而非五个真实人口样本。原图上同形失业人形未注明单位，不可按单位重复统计。
+3. **图符可叠加状态、事件与时间。** [ISO-CASE-0003 And the Oscar Goes To…｜历年奥斯卡获奖者](../02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/CASE-0018-Oscar-Awards/06-ISOTYPE分析.md) 以星形个数和黑/灰填充表达累计荣誉与参考时点；[ISO-CASE-0004 Love Me Do｜披头士发行历程与专辑销量](../02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0020-Love-Me-Do/06-ISOTYPE分析.md) 的音符用于事件记录，唱片环的宽度另表示销量，不将环宽称为等尺寸单位计数。
+4. **欠缺数值映射须降级标注。** [ISO-CASE-0002 General Information｜香港北区与东京江东区对比](../02-信息图形类型案例/06-比较型-Comparison/案例/CASE-0013-Hong-Kong-Tokyo-Comparison/06-ISOTYPE分析.md) 人形及楼群形态直觉比较人口和密度，但没有单枚单位/舍入说明，仅作 ISOTYPE-inspired 参考。
+
+以上是逆向读图的案例证据，不是历史 ISOTYPE 原作、作者确证的创作流程或独立用户实验。
