@@ -1,0 +1,9 @@
+record_id,category_id,category,raw_value,unit,symbol_unit,displayed_symbols,rounding_rule
+ISO-01,G04,油中煎炸,5,项,1,5,无需取整
+ISO-02,G01,平锅/铁板摊煎,4,项,1,4,无需取整
+ISO-03,G05,汤卤加工,3,项,1,3,无需取整
+ISO-04,G03,模具加热成形,2,项,1,2,无需取整
+ISO-05,G02,煎焖复合,1,项,1,1,无需取整
+ISO-06,G06,蒸制,1,项,1,1,无需取整
+ISO-07,G07,糖浆黏合成形,1,项,1,1,无需取整
+ISO-08,G08,卷制成形,1,项,1,1,无需取整
