@@ -1,0 +1,24 @@
+node_id,institution,label,kind,evidence
+N01,众议院入口,Bill,入口,原图可见标签
+N02,众议院,Introducing Legislation,主阶段,原图可见标签
+N03,众议院,Committee Assignment,关联节点,原图可见标签
+N04,众议院,Committee Work,主阶段,原图可见标签
+N05,众议院,Put on Calendar,主阶段,原图可见标签
+N06,众议院,Debate & Amend,主阶段,原图可见标签
+N07,众议院,House Vote,子节点,原图可见标签
+N08,众议院,Budget & Engrossment,主阶段,原图可见标签
+N09,众议院,HOR Act,交接节点,原图可见标签
+N10,参议院入口,Bill,入口,原图可见标签
+N11,参议院,Introducing Legislation,主阶段,原图可见标签
+N12,参议院,Committee Work,主阶段,原图可见标签
+N13,参议院,Put on Calendar,主阶段,原图可见标签
+N14,参议院,Debate & Amend,主阶段,原图可见标签
+N15,参议院,Senate Vote,子节点,原图可见标签
+N16,参议院,Amended Back to HOR,分支,原图可见标签
+N17,参议院,Unamended,分支,原图可见标签
+N18,两院,Conference,协调节点,原图可见标签
+N19,登记,Enrollment,主阶段,原图可见标签
+N20,总统,Final Approval or Disapproval,主阶段,原图可见标签
+N21,公布,Publication,主阶段,原图可见标签
+N22,结果,Law,结果,原图可见标签
+N23,参议院,2 Day Wait,关联节点,原图可见标签

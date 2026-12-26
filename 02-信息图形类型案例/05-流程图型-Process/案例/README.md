@@ -14,3 +14,14 @@
 - [统一案例分析模板](../../案例分析模板.md)
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范 V3](../../案例录入与知识回写规范.md)
+
+
+## 2026-12-26｜最新案例清单（上方为初始记录）
+
+| 案例 | 主归属 | 原图 | 分析 | 状态 |
+|---|---|---|---|---|
+| CASE-0002 | 编年型 | [PNG](./CASE-0002-Our-Process-曲线流程信息图/原图.png) | [分析](./CASE-0002-Our-Process-曲线流程信息图/分析.md) | 含占位正文模板，保守不计完整作品 |
+| CASE-0026 | 编年型 | [WEBP](./CASE-0026-Terracotta-Warrior-Making/原图.webp) | [分析](./CASE-0026-Terracotta-Warrior-Making/案例1分析.md) | 既有完整案例 |
+| CASE-0049 | 编年型 | [JPG](./CASE-0049-How-Our-Laws-Are-Made/原图.jpg) | [分析](./CASE-0049-How-Our-Laws-Are-Made/案例1分析.md) · [数据](./CASE-0049-How-Our-Laws-Are-Made/02-基础数据集.csv) · [来源授权](./CASE-0049-How-Our-Laws-Are-Made/00-案例概览与原图来源.md) | 用户同意的新公开授权完整案例 |
+
+3档、3份原图和分析；排除模板后2份完整作品，达到课程数量要求。非最终教师评定。
